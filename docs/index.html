@@ -1,25 +1,81 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f5f1"><title>Brilliant · 海外营销学习工作台</title>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f6f3">
+<title>Brilliant · 海外营销能力提升工作台</title>
 <style>
-:root{--bg:#f7f5f1;--paper:#fffefa;--ink:#242521;--muted:#77786f;--line:#e8e5dc;--accent:#c96f79;--soft:#f7e9e8;--shadow:0 12px 36px #28261e0b}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}.wrap{max-width:1080px;margin:auto;padding:38px 28px 70px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:54px}.brand{font-size:13px;letter-spacing:.16em;font-weight:700}.date{font-size:13px;color:var(--muted)}.eyebrow{font-size:11px;letter-spacing:.18em;color:var(--accent);font-weight:700}.hero{max-width:760px;margin-bottom:38px}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.16;letter-spacing:-.045em;margin:13px 0 18px}.hero p,.card p,.focus p{color:var(--muted)}.hero p{max-width:650px}.progress{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin:34px 0 42px;box-shadow:var(--shadow)}.progresshead{display:flex;justify-content:space-between;margin-bottom:13px;font-size:14px}.track{height:7px;background:#eeece5;border-radius:20px;overflow:hidden}.bar{height:100%;width:0;background:var(--accent);transition:width .2s}.head{display:flex;justify-content:space-between;align-items:end;margin:0 0 16px}.head h2,.panel h2{font-size:21px;margin:0}.head p,.sub{font-size:12px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:44px}.card,.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--shadow)}.card{min-height:190px}.num{font-size:11px;color:var(--accent);letter-spacing:.14em;font-weight:700}.card h3{font-size:18px;margin:10px 0 8px}.card p{font-size:13px;margin:0}.tag{display:inline-block;margin-top:18px;padding:4px 9px;border-radius:30px;background:#f0eee8;color:#66675f;font-size:11px}.cols{display:grid;grid-template-columns:1.08fr .92fr;gap:18px;align-items:start}.panel h2{margin-bottom:5px}.sub{margin:0 0 20px}.task{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.task:last-child{border:0}.task input{appearance:none;width:18px;height:18px;border:1.5px solid #c9c6bc;border-radius:5px;margin:4px 0 0;flex:none;cursor:pointer}.task input:checked{background:var(--accent);border-color:var(--accent)}.task input:checked:after{content:"✓";color:white;display:block;text-align:center;line-height:16px}.task label{cursor:pointer;font-size:14px}.task small{display:block;color:var(--muted);font-size:12px;margin-top:3px}.task.done label span{text-decoration:line-through;color:#9a9a91}.focus{padding:16px 0;border-bottom:1px solid var(--line)}.focus:last-of-type{border:0}.focus strong{font-size:14px}.focus p{font-size:13px;margin:5px 0 0}.deliver{margin-top:18px;background:var(--soft);border-radius:12px;padding:16px}.deliver b{font-size:12px;color:#99545c}.deliver p{font-size:13px;margin:5px 0 0;color:#5f4d4e}.bottom{margin-top:46px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:var(--muted);font-size:12px}.quote{font:italic 16px Georgia,serif;color:#56574f}@media(max-width:760px){.wrap{padding:24px 18px 50px}.top{margin-bottom:38px}.grid,.cols{grid-template-columns:1fr}.card{min-height:auto}.head{align-items:start;flex-direction:column;gap:5px}.bottom{flex-direction:column;gap:8px}}
-</style></head><body><main class="wrap">
-<header class="top"><div class="brand">BRILLIANT / LEARNING DESK</div><div class="date" id="today"></div></header>
-<section class="hero"><div class="eyebrow">CURRENT CHAPTER · OVERSEAS B2B MARKETING</div><h1>把营销能力，<br>一点点变成自己的。</h1><p>这是你当前阶段的学习工作台。重点不是把所有工具学完，而是逐步建立理解业务、策划内容、判断效果的能力。</p></section>
-<section class="progress"><div class="progresshead"><b>本阶段任务进度</b><span id="progressText">0 / 6 已完成</span></div><div class="track"><div class="bar" id="progressBar"></div></div></section>
-<div class="head"><h2>当前三条主线</h2><p>先建立可用于工作的基础能力</p></div>
-<section class="grid"><article class="card"><div class="num">01 / CONTENT</div><h3>内容与渠道</h3><p>理解不同渠道的角色，能围绕目标客户和购买阶段规划内容，而不只是发布帖子。</p><span class="tag">LinkedIn · YouTube · Email</span></article><article class="card"><div class="num">02 / WEBSITE</div><h3>官网与 SEO</h3><p>看懂 B2B 官网的信息结构，理解搜索需求、关键词意图，以及页面如何承接客户问题。</p><span class="tag">SEO · Website structure</span></article><article class="card"><div class="num">03 / MEASUREMENT</div><h3>数据与效果判断</h3><p>掌握营销常用指标，理解 GA4、GTM、UTM 的基本关系，能解释数据意味着什么。</p><span class="tag">GA4 · GTM · UTM</span></article></section>
-<section class="cols"><div class="panel"><h2>近期行动清单</h2><p class="sub">按顺序推进，不要求一天全部完成。勾选状态保存在当前浏览器。</p><div id="tasks">
-<div class="task"><input type="checkbox" id="t1"><label for="t1"><span>梳理 YouTube 在 B2B 营销中的作用</span><small>区分品牌认知、产品解释、案例证明与搜索流量。</small></label></div>
-<div class="task"><input type="checkbox" id="t2"><label for="t2"><span>拆解一个海外 B2B 企业的 YouTube 频道</span><small>观察栏目、视频主题、长短视频分工和内容引导。</small></label></div>
-<div class="task"><input type="checkbox" id="t3"><label for="t3"><span>理解 SEO 的核心工作逻辑</span><small>从搜索意图、关键词、页面匹配和内容质量入手。</small></label></div>
-<div class="task"><input type="checkbox" id="t4"><label for="t4"><span>认识 B2B 官网的关键页面</span><small>区分产品页、解决方案页、行业页、案例页和资源页。</small></label></div>
-<div class="task"><input type="checkbox" id="t5"><label for="t5"><span>理解 Email 营销的基本链路</span><small>客户分层、触达内容、发送节奏、回复与后续跟进。</small></label></div>
-<div class="task"><input type="checkbox" id="t6"><label for="t6"><span>建立营销数据指标的基本认知</span><small>理解曝光、互动、访问、转化、MQL/SQL 的区别。</small></label></div>
-</div></div><aside class="panel"><h2>学习时重点抓什么</h2><p class="sub">每个模块都用同一套判断标准</p>
-<div class="focus"><strong>理解业务问题</strong><p>企业想触达谁？客户处于什么决策阶段？他们需要什么信息才能继续判断？</p></div>
-<div class="focus"><strong>看懂渠道作用</strong><p>这个渠道适合解决什么问题？它与官网、销售、展会和其他内容如何配合？</p></div>
-<div class="focus"><strong>形成可交付产出</strong><p>能否做出一份内容规划、页面分析、竞品拆解或简单的数据复盘？</p></div>
-<div class="deliver"><b>本阶段的成果标准</b><p>不是记住一堆术语，而是能独立解释一个 B2B 企业为什么做某类营销、面向谁、用什么内容，以及如何初步判断效果。</p></div></aside></section>
-<footer class="bottom"><span>BRILLIANT · YOUR PERSONAL SKILL WORKSPACE</span><span class="quote">“Your idol is your future self.”</span></footer></main>
-<script>document.getElementById('today').textContent=new Intl.DateTimeFormat('zh-CN',{year:'numeric',month:'long',day:'numeric',weekday:'long'}).format(new Date());const checks=[...document.querySelectorAll('#tasks input')];checks.forEach(c=>{c.checked=localStorage.getItem('b2bdesk-'+c.id)==='1';c.addEventListener('change',()=>{localStorage.setItem('b2bdesk-'+c.id,c.checked?'1':'0');update()})});function update(){let n=checks.filter(c=>c.checked).length;document.getElementById('progressText').textContent=n+' / '+checks.length+' 已完成';document.getElementById('progressBar').style.width=n/checks.length*100+'%';checks.forEach(c=>c.closest('.task').classList.toggle('done',c.checked))}update();</script></body></html>
+:root{--bg:#f8f6f3;--paper:#fffefa;--ink:#292925;--muted:#77776f;--line:#e9e5de;--rose:#c87983;--rosebg:#f7e9e9;--sage:#eaf0e9;--blue:#edf1f5;--sand:#f2eee7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:auto;padding:38px 28px 64px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:52px}.brand{font-size:12px;letter-spacing:.17em;font-weight:700}.date{font-size:12px;color:var(--muted)}
+.kicker{font-size:11px;letter-spacing:.16em;color:var(--rose);font-weight:700}.hero{max-width:780px}.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.2;letter-spacing:-.045em;margin:12px 0 15px;font-weight:650}.hero p{color:var(--muted);margin:0;max-width:700px;font-size:15px}
+.rule{margin:30px 0 38px;padding:20px 23px;background:var(--paper);border:1px solid var(--line);border-radius:15px}.rule b{display:block;font-size:14px;margin-bottom:5px}.rule p{margin:0;color:var(--muted);font-size:13px}
+h2{font-size:21px;letter-spacing:-.025em;margin:0 0 5px}.intro{font-size:12px;color:var(--muted);margin:0 0 17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.card{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:19px}.label{font-size:10px;letter-spacing:.13em;color:var(--rose);font-weight:700}.card h3{font-size:17px;margin:8px 0 5px}.card p{font-size:13px;color:var(--muted);margin:0}.pill{display:inline-block;font-size:11px;background:var(--sand);padding:3px 9px;border-radius:30px;margin-top:13px;color:#66645e}
+section{margin-top:40px}.two{display:grid;grid-template-columns:1.1fr .9fr;gap:15px;align-items:start}.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px}.panel h3{font-size:18px;margin:0 0 4px}.panel .intro{margin-bottom:14px}
+.task{display:flex;gap:11px;padding:13px 0;border-bottom:1px solid var(--line);align-items:flex-start}.task:last-child{border:0;padding-bottom:0}.task input{appearance:none;flex:0 0 17px;width:17px;height:17px;border:1px solid #c8c3ba;border-radius:5px;margin:4px 0 0;cursor:pointer}.task input:checked{background:var(--rose);border-color:var(--rose)}.task input:checked:after{content:"✓";display:block;color:#fff;font-size:12px;text-align:center;line-height:15px}.task label{font-size:13px;cursor:pointer}.task small{display:block;color:var(--muted);font-size:11px;margin-top:3px}.task.done label span{text-decoration:line-through;color:#999}
+.progress{margin-top:17px}.progress-head{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;margin-bottom:7px}.track{height:6px;background:#eeebe5;border-radius:9px;overflow:hidden}.bar{height:100%;width:0;background:var(--rose);transition:width .2s}
+.callout{background:var(--rosebg);padding:15px;border-radius:12px;margin-top:15px}.callout b{font-size:12px;color:#95545d}.callout p{font-size:12px;color:#625455;margin:4px 0 0}
+.module-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.module{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:20px}.module h3{font-size:17px;margin:0 0 4px}.module>p{font-size:12px;color:var(--muted);margin:0 0 12px}.module details{border-top:1px solid var(--line);padding-top:9px;margin-top:9px}.module summary{font-size:12px;font-weight:650;cursor:pointer}.module ul{padding-left:18px;margin:7px 0 0}.module li{font-size:12px;margin:4px 0;color:#55564f}
+.footnote{padding:15px 17px;background:#f0eee9;border-radius:12px;font-size:12px;color:#66665f;margin-top:15px}
+footer{margin-top:42px;padding-top:17px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:15px;color:var(--muted);font-size:11px}
+@media(max-width:760px){.wrap{padding:25px 17px 48px}.top{margin-bottom:38px}.grid,.two,.module-grid{grid-template-columns:1fr}.hero h1{font-size:36px}footer{display:block}footer span{display:block;margin:4px 0}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="brand">BRILLIANT / PERSONAL LEARNING DESK</div><div class="date" id="date"></div></header>
+<div class="hero"><div class="kicker">CURRENT STAGE · CAREER DEVELOPMENT</div><h1>海外营销能力提升<br>从会执行，到能独立策划与判断。</h1><p>为下一份海外营销岗位做准备。当前重点是补齐 YouTube、SEO、Email 的实操能力，同时提升跨平台内容判断、视频脚本和营销数据分析。学习围绕真实工作产出展开，不重复已经做过的基础执行。</p></div>
+<div class="rule"><b>本阶段的学习原则</b><p>每个模块都要走过「理解业务问题 → 独立完成基础产出 → 解释结果并提出调整」。不以看完课程或记住术语作为完成标准；练习成果要真实，方案练习要明确标注为模拟方案，不能包装成真实项目业绩。</p></div>
+
+<section><h2>当前阶段的四条主线</h2><p class="intro">按求职优先级安排，不代表四条线每天平均分配时间。</p>
+<div class="grid">
+<article class="card"><div class="label">01 / SHORT-TERM JOB PRIORITY</div><h3>YouTube · SEO · Email</h3><p>针对下一份岗位常见要求补齐能力，亲自研究、拆解和练习，形成可以展示、讲解的作品或方案。</p><span class="pill">近期优先推进</span></article>
+<article class="card"><div class="label">02 / CORE CONTENT SKILLS</div><h3>社媒内容 · 视频脚本 · 平台研究</h3><p>在已有 LinkedIn、Facebook、X 运营经验上，提升内容创意、图文质量、视频叙事和跨平台判断。</p><span class="pill">持续训练</span></article>
+<article class="card"><div class="label">03 / MEASUREMENT</div><h3>社媒与独立站数据分析</h3><p>从整理曝光、互动等数据，提升到分析内容表现、流量质量、页面行为，并提出下一步优化方向。</p><span class="pill">核心能力补强</span></article>
+<article class="card"><div class="label">04 / LONG-TERM BUSINESS SENSE</div><h3>XMind 行业与品牌研究</h3><p>持续研究行业、客户、产品、竞品、品牌与商业模式；将研究用于理解业务、判断内容机会。</p><span class="pill">长期积累</span></article>
+<article class="card"><div class="label">SUPPORTING SKILLS</div><h3>Figma · 英语口语</h3><p>Figma 用于营销图文素材与视觉协作；英语口语保持工作场景表达练习，作为辅助能力。</p><span class="pill">辅助，不抢主线时间</span></article>
+<article class="card"><div class="label">NOT IN CURRENT SCOPE</div><h3>广告投放暂缓</h3><p>当前阶段不把广告投放列为学习重点，先把内容、自然流量、Email 和数据分析基础练扎实。</p><span class="pill">暂不安排</span></article>
+</div></section>
+
+<section class="two">
+<div class="panel"><h3>从明天开始 · 近期行动清单</h3><p class="intro">先从视频研究与脚本练习开始，再逐步推进 YouTube、SEO、Email 和分析练习。</p>
+<div id="tasks">
+<div class="task"><input type="checkbox" id="a1"><label for="a1"><span>研究并拆解一条优秀的 B2B 品牌视频</span><small>自己找案例，拆解开头、受众/场景、问题、解决方案呈现、证据、价值表达和 CTA；记录为什么有效。</small></label></div>
+<div class="task"><input type="checkbox" id="a2"><label for="a2"><span>独立写一版视频脚本</span><small>先根据一个明确产品或应用场景自己写，再用 AI 辅助检查逻辑和表达；保留初稿与修改稿，说明修改原因。</small></label></div>
+<div class="task"><input type="checkbox" id="a3"><label for="a3"><span>规划一个 B2B YouTube 频道的内容运营</span><small>明确频道受众与定位、内容支柱、长视频/Shorts 分工、选题方向、发布优化和基础复盘指标。</small></label></div>
+<div class="task"><input type="checkbox" id="a4"><label for="a4"><span>完成一个 B2B 独立站 SEO 案例练习</span><small>从关键词与搜索意图出发，规划对应页面，提出内容结构、页面基础优化和内部链接建议。</small></label></div>
+<div class="task"><input type="checkbox" id="a5"><label for="a5"><span>设计一套 B2B Email 培育方案</span><small>明确客户分层、每阶段触达目标、邮件序列与发送节奏，写出邮件样例；标注为模拟方案。</small></label></div>
+<div class="task"><input type="checkbox" id="a6"><label for="a6"><span>做一次社媒内容表现分析</span><small>比较不同主题、形式和内容表现，解释可能原因，提出下一轮选题或素材调整。</small></label></div>
+<div class="task"><input type="checkbox" id="a7"><label for="a7"><span>做一次 GA4 独立站数据分析练习</span><small>观察流量来源、关键页面、用户行为与转化路径；理解 GTM/UTM 在数据采集和归因中的作用。</small></label></div>
+<div class="task"><input type="checkbox" id="a8"><label for="a8"><span>持续完成 XMind 行业/品牌主题研究</span><small>使用已有行业、客户、产品、竞品、品牌研究框架；按主题拆分，不要求每次都做成完整大报告。</small></label></div>
+</div>
+<div class="progress"><div class="progress-head"><span>清单完成进度</span><span id="progressText">0 / 8</span></div><div class="track"><div class="bar" id="bar"></div></div></div>
+<div class="callout"><b>明天的第一个具体动作</b><p>选一条与你目标行业相关的 B2B 品牌视频，先独立拆解结构和表达逻辑；随后自己写一版脚本。不要先从泛泛看教程开始。</p></div>
+</div>
+<aside class="panel"><h3>已有基础，不从零重复</h3><p class="intro">以下属于已经接触或做过的工作，接下来重点提升质量与独立判断。</p>
+<div class="module"><h3>已有社媒执行经验</h3><ul><li>LinkedIn / Facebook / X 日常内容运营</li><li>选题、英文文案、设计 Brief 与视觉跟进</li><li>竞品社媒研究、月度数据整理与复盘</li><li>展会前中后内容策划与发布</li></ul></div>
+<div class="callout"><b>接下来要补的不是“再做一遍发布”</b><p>重点转向内容策略、跨平台差异、视频研究与脚本、SEO/Email 实操，以及从数据中得出有依据的优化判断。</p></div>
+</aside></section>
+
+<section><h2>各模块需要练到什么程度</h2><p class="intro">点击模块展开学习重点与成果标准。成果以可展示的练习文件为主，不虚构真实业务结果。</p>
+<div class="module-grid">
+<article class="module"><h3>YouTube · 频道与视频内容</h3><p>从了解平台走向能规划频道内容，并完成视频内容拆解和脚本练习。</p><details><summary>重点学习</summary><ul><li>频道定位、目标受众与内容支柱</li><li>长视频与 Shorts 的不同作用及内容再利用</li><li>选题、标题、封面、发布与基础数据观察</li><li>产品演示、技术解释、应用场景、客户案例</li></ul></details><details><summary>练习成果</summary><ul><li>一份简洁的 B2B YouTube 频道运营方案</li><li>视频拆解记录与原创脚本，保留修改过程</li></ul></details></article>
+<article class="module"><h3>SEO · B2B 独立站</h3><p>目标不是成为 SEO 专家，而是能支持独立站内容规划与基础优化。</p><details><summary>重点学习</summary><ul><li>关键词研究与搜索意图</li><li>产品页、解决方案页、案例页的内容规划</li><li>页面基础优化、标题描述与内部链接</li><li>观察自然搜索流量和页面表现</li></ul></details><details><summary>练习成果</summary><ul><li>一个从关键词到页面规划的完整案例</li><li>能说明页面为什么这样规划、服务哪类搜索需求</li></ul></details></article>
+<article class="module"><h3>Email · B2B 客户培育</h3><p>理解如何围绕不同客户需求设计持续触达，而不只是写一封促销邮件。</p><details><summary>重点学习</summary><ul><li>客户分层与触达目标</li><li>邮件主题、内容价值与行动引导</li><li>邮件序列、发送节奏与培育逻辑</li><li>打开、点击、回复等指标的解释边界</li></ul></details><details><summary>练习成果</summary><ul><li>一份 B2B 邮件培育策略</li><li>一组邮件样例，明确标注为模拟方案</li></ul></details></article>
+<article class="module"><h3>社媒内容 · 跨平台判断</h3><p>以已有 LinkedIn 经验为基础，不重复基础发布流程，提升内容创作与平台理解。</p><details><summary>重点学习</summary><ul><li>图文：素材吸引力、信息层级、文案重点与行动引导</li><li>视频：案例拆解、脚本、叙事、演示与应用场景表达</li><li>研究 LinkedIn、YouTube、Facebook、Instagram、X、TikTok</li><li>理解平台受众、内容形式、分发特点与平台间内容适配</li></ul></details><details><summary>练习成果</summary><ul><li>持续积累视频拆解和原创脚本</li><li>同一主题尝试适配不同平台，并解释改编逻辑</li></ul></details></article>
+<article class="module"><h3>数据分析 · 社媒与网站</h3><p>从“会整理指标”提升到“解释表现、发现问题并提出行动”。</p><details><summary>社媒分析</summary><ul><li>理解各平台后台指标及口径差异</li><li>比较内容主题、形式、受众反应和表现变化</li><li>结合内容本身解释表现，不把相关性直接当因果</li><li>提出下一轮选题、素材或发布时间调整</li></ul></details><details><summary>网站分析</summary><ul><li>GA4：流量来源、关键页面、用户行为与转化路径</li><li>GTM：理解标签、触发器、变量及基础事件部署</li><li>UTM：理解营销链接参数与流量识别</li><li>关注流量质量与关键行为，不只看访问量</li></ul></details></article>
+<article class="module"><h3>XMind · 长期业务研究</h3><p>持续把行业与企业研究转化为业务理解和营销判断。</p><details><summary>研究范围</summary><ul><li>行业：市场结构、需求变化与区域差异</li><li>客户：客户类型、决策角色、需求与购买因素</li><li>产品：产品线、应用场景、客户价值与差异</li><li>竞品：产品定位、市场动作与内容策略</li><li>品牌与商业模式：出海阶段、市场布局与业务逻辑</li></ul></details><details><summary>使用方式</summary><ul><li>沿用已有 XMind 框架，不另起重复体系</li><li>可做单一主题研究，也可做完整品牌研究</li><li>研究结论反哺选题、内容表达与营销判断</li></ul></details></article>
+</div></section>
+
+<section><h2>辅助能力与完成标准</h2><div class="grid">
+<article class="card"><div class="label">SUPPORT</div><h3>Figma</h3><p>练习海外 B2B 社媒单图、轮播图和基础视觉表达；服务于内容交付，不把设计转岗作为当前目标。</p></article>
+<article class="card"><div class="label">SUPPORT</div><h3>英语口语</h3><p>保持海外工作场景表达练习，重点是面试、产品介绍、工作沟通和展会交流的清晰表达。</p></article>
+<article class="card"><div class="label">QUALITY BAR</div><h3>理解 · 产出 · 判断</h3><p>理解为什么做；能独立完成基础交付；能解释结果、发现问题并提出合理的下一步。</p></article>
+</div><div class="footnote">已有约 3 个月 B2B 海外社媒运营经验：做过 LinkedIn / Facebook / X 内容、选题、英文文案、设计 Brief、竞品研究、月度数据报告及展会内容策划。学习计划应建立在这些经验之上，重点补齐尚未独立掌握的 YouTube、SEO、Email、视频脚本与更深入的数据分析。广告投放目前暂缓。</div></section>
+<footer><span>BRILLIANT · OVERSEAS MARKETING LEARNING DESK</span><span>任务勾选只保存在当前浏览器本地，不连接外部数据服务。</span></footer>
+</main>
+<script>
+document.getElementById('date').textContent=new Intl.DateTimeFormat('zh-CN',{year:'numeric',month:'long',day:'numeric',weekday:'long'}).format(new Date());
+const boxes=[...document.querySelectorAll('#tasks input')],key='brilliant-learning-desk-v2';let saved={};try{saved=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
+function refresh(){let n=boxes.filter(x=>x.checked).length;document.getElementById('progressText').textContent=n+' / '+boxes.length;document.getElementById('bar').style.width=(n/boxes.length*100)+'%';boxes.forEach(x=>x.closest('.task').classList.toggle('done',x.checked))}
+boxes.forEach(x=>{x.checked=!!saved[x.id];x.addEventListener('change',()=>{saved[x.id]=x.checked;localStorage.setItem(key,JSON.stringify(saved));refresh()})});refresh();
+</script></body></html>
